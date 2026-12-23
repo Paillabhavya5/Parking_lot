@@ -1,7 +1,7 @@
 from enum import Enum
 
 
-class Gate_type(Enum):
+class GateType(Enum):
     ENTRY = "ENTRY"
     EXIT = "EXIT"
     VIP = "VIP"

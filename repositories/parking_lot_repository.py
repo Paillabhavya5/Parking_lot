@@ -8,3 +8,6 @@ class ParkingLotRepository:
             if parking_lot_id in self.parking_lots:
                 return self.parking_lots[parking_lot_id]
             return None
+
+    def save_parking_lot(self, parking_lot: Parkinglot)-> None:
+        self.parking_lots[parking_lot.id] = parking_lot

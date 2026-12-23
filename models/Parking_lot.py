@@ -5,7 +5,7 @@ from models.status import Status
 from models.Gate import Gate
 from models.Parking_floor import ParkingFloor
 class Parkinglot:
-    def __init__(self, id:int, name:str, address:str, status:Status, vehicle_type:VehicleType, gate:Gate, parking_floors:List[ParkingFloor]):
+    def __init__(self, id:int, name:str, address:str, status:Status, vehicle_type:List[VehicleType], gate:list[Gate], parking_floors:List[ParkingFloor]):
         self.id = id
         self.name = name
         self.address = address
