@@ -1,7 +1,7 @@
-from models.Vehicle_type import VehicleTypes
+from models.Vehicle_type import VehicleType
 from models.status import Status
-class Parking_spot:
-    def __init__(self,id:int, number:str, type:VehicleTypes, status:Status):
+class ParkingSpot:
+    def __init__(self,id:int, number:str, type:VehicleType, status:Status):
         self.id = id
         self.number = number
         self.type = type
